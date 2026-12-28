@@ -2,3 +2,5 @@ Name = Syed Sameer Ul Hassan
 Section = Red 
 Department = Bachelor of Science in Artificial Intelligence
 Institute = Pak Austria Fachhochschule - Institite Of Applied Sciences And Technology
+
+New Line Acording To Task 
